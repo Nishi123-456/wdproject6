@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Local Sports Club</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f8f9fa; color: #333; }
+    header { background: #004aad; color: #fff; padding: 20px 0; text-align: center; }
+    nav { background: #033b82; padding: 10px; text-align: center; }
+    nav a { color: #fff; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    section { padding: 40px; max-width: 1000px; margin: auto; background: #fff; margin-top: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+    h2 { color: #004aad; }
+    table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+    th, td { border: 1px solid #ddd; padding: 10px; text-align: center; }
+    th { background: #004aad; color: #fff; }
+    .player-card { display: inline-block; width: 30%; margin: 1%; background: #eee; padding: 20px; border-radius: 8px; text-align: center; }
+    .player-card img { width: 100px; height: 100px; border-radius: 50%; }
+    .discussion { border: 1px solid #ddd; padding: 15px; margin-bottom: 15px; background: #fafafa; border-radius: 6px; }
+    footer { background: #004aad; color: #fff; text-align: center; padding: 15px; margin-top: 30px; }
+    input, textarea, button { width: 100%; padding: 10px; margin: 5px 0; border: 1px solid #ccc; border-radius: 5px; }
+    button { background: #004aad; color: #fff; border: none; cursor: pointer; }
+    button:hover { background: #033b82; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Local Sports Club</h1>
+  <p>Official portal for match updates, team stats, and fan community</p>
+</header>
+
+<nav>
+  <a href="#schedule">Match Schedule</a>
+  <a href="#players">Player Profiles</a>
+  <a href="#stats">Team Stats</a>
+  <a href="#fans">Fan Discussions</a>
+</nav>
+
+<section id="schedule">
+  <h2>Upcoming Match Schedule</h2>
+  <table>
+    <tr><th>Date</th><th>Opponent</th><th>Venue</th><th>Time</th></tr>
+    <tr><td>Nov 2, 2025</td><td>City Hawks</td><td>Main Stadium</td><td>7:00 PM</td></tr>
+    <tr><td>Nov 10, 2025</td><td>River Tigers</td><td>City Arena</td><td>6:30 PM</td></tr>
+    <tr><td>Nov 16, 2025</td><td>Mountain Lions</td><td>Main Stadium</td><td>8:00 PM</td></tr>
+  </table>
+</section>
+
+<section id="players">
+  <h2>Meet Our Players</h2>
+  <div class="player-card">
+    <img src="https://e0.365dm.com/15/08/2048x1152/john-smit-south-africa-springboks-world-cup-world-cup-2011_3342132.jpg?20150825152412" alt="Player 1">
+    <h3>John Smith</h3>
+    <p>Forward | #9</p>
+  </div>
+  <div class="player-card">
+    <img src="https://pbs.twimg.com/profile_images/584445890594787329/bjBtghPf_400x400.jpg" alt="Player 2">
+    <h3>Alex Brown</h3>
+    <p>Goalkeeper | #1</p>
+  </div>
+  <div class="player-card">
+    <img src="https://www.cbs42.com/wp-content/uploads/sites/81/2018/09/AP_100227134531_1535823626667_53875630_ver1.0.jpg" alt="Player 3">
+    <h3>Mike Johnson</h3>
+    <p>Defender | #5</p>
+  </div>
+</section>
+
+<section id="stats">
+  <h2>Team Stats - 2025 Season</h2>
+  <table>
+    <tr><th>Matches Played</th><th>Wins</th><th>Losses</th><th>Draws</th><th>Points</th></tr>
+    <tr><td>15</td><td>10</td><td>3</td><td>2</td><td>32</td></tr>
+  </table>
+</section>
+
+<section id="fans">
+  <h2>Fan Discussions</h2>
+  <div class="discussion">
+    <strong>Alex:</strong>
+    <p>What a performance last night! The defense was solid.</p>
+  </div>
+  <div class="discussion">
+    <strong>Kumar:</strong>
+    <p>Looking forward to the next home game! Go team!</p>
+  </div>
+
+  <h3>Join the Discussion</h3>
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <textarea placeholder="Share your thoughts..." rows="4" required></textarea>
+    <button type="submit">Post Comment</button>
+  </form>
+</section>
+
+</body>
+</html>
